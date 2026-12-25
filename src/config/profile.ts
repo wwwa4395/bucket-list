@@ -1,7 +1,7 @@
 export const profile = {
-  name: "Minh Anh",
-  bio: "Ghi lại những mục tiêu nhỏ và những ước mơ lớn.",
-  avatar: "./avatar.svg",
+  name: "Con cá bụng bự",
+  bio: "Ghi lại những thứ có vẻ quan trọng.",
+  avatar: "./avatar.jpg",
   categories: [
     "Học tập & Sự nghiệp",
     "Sức khỏe",
