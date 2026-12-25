@@ -2,6 +2,10 @@
 
 Ứng dụng tiếng Việt cho một chủ tài khoản, dùng React, TypeScript, Vite, Tailwind CSS, Lucide, Recharts và Supabase. Hai địa chỉ dùng HashRouter nên có thể tải lại trên GitHub Pages.
 
+## Bàn giao kỹ thuật
+
+Trước khi phát triển tiếp, đọc [quy tắc cho agent](AGENTS.md) và [bản bàn giao kỹ thuật](docs/HANDOFF.md) để nắm kiến trúc, quyền truy cập và các bước còn cần kiểm chứng.
+
 ## Chạy thử
 
 Cài Node.js 24 và npm, sau đó chạy trong thư mục dự án.
